@@ -4,6 +4,13 @@ class LoginPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold(
+      body: Center(
+        child: Container(
+          child: Text("Login Page"),
+        ),
+      ),
+      
+    );
   }
 }
